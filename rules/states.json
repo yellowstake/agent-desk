@@ -1,0 +1,2693 @@
+{
+ "$comment": "Planning data, not legal advice. Every rule carries its citation. Hours are local [start, end) in 24h decimal; null means no calls that day.",
+ "checked": "2026-11-27",
+ "states": {
+  "AL": {
+   "name": "Alabama",
+   "timeZones": [
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     8,
+     20
+    ],
+    "sat": [
+     8,
+     20
+    ],
+    "sun": null,
+    "holidays": true,
+    "source": {
+     "label": "Ala. Admin. Code r. 770-X-5-.17",
+     "url": "https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-770-X-5-.17"
+    }
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "The PSC says that Alabama adopted the national registry and merged its state list into it",
+    "citation": "Ala. Code 8-19C-2; Ala. Admin. Code r. 770-X-5-.31"
+   },
+   "automatedCalls": {
+    "status": "none",
+    "summary": "No statute found. A PSC rule regulates automatic dialers",
+    "citation": "Ala. Admin. Code r. 770-X-5-.17"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A PSC rule requires notice and permission to record consumer responses",
+    "citation": "Ala. Code 13A-11-30, 13A-11-31"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Get a license from the Attorney General before you do business in Alabama",
+    "citation": "Ala. Code 8-19A-5",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "AK": {
+   "name": "Alaska",
+   "timeZones": [
+    "America/Anchorage",
+    "America/Adak"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "State law bars solicitations to numbers on the national registry",
+    "citation": "AS 45.50.475(a)(2)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Sales calls with automated or recorded messages are a violation",
+    "citation": "AS 45.50.475(a)(4)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "The consent of one party to the conversation is enough",
+    "citation": "AS 42.20.310(a)(1)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register with the Department of Law 30 days before each campaign",
+    "citation": "AS 45.63.010",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "AZ": {
+   "name": "Arizona",
+   "timeZones": [
+    "America/Phoenix",
+    "America/Denver"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "State law bars sales calls and texts to registry numbers",
+    "citation": "A.R.S. 44-1282"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Do not make unsolicited sales calls to mobile phones. Prerecorded calls need consent",
+    "citation": "A.R.S. 44-1278(B)(3) and (4)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "The consent of one party to the communication is enough",
+    "citation": "A.R.S. 13-3005, 13-3012(9)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "File a registration statement with the Secretary of State first",
+    "citation": "A.R.S. 44-1272",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "AR": {
+   "name": "Arkansas",
+   "timeZones": [
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "The Attorney General says that the state list merged with the federal list",
+    "citation": "Ark. Code Ann. 4-99-405"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "It is unlawful to use an automatic dialer to play recorded sales messages",
+    "citation": "Ark. Code Ann. 5-63-204(a)(1)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party to the call, or a person with one party's prior consent, can record",
+    "citation": "Ark. Code Ann. 5-60-120(a)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register with the Secretary of State 10 days before you do business",
+    "citation": "Ark. Code Ann. 4-99-104",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "CA": {
+   "name": "California",
+   "timeZones": [
+    "America/Los_Angeles"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "The Legislature adopted the California numbers on the national registry",
+    "citation": "Cal. Bus. & Prof. Code 17590"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Calls from a prerecorded message device need a prior agreement, or consent that a live operator gets first",
+    "citation": "Cal. Pub. Util. Code 2873, 2874"
+   },
+   "recordingConsent": {
+    "status": "all",
+    "summary": "All parties must consent before you record a confidential communication",
+    "citation": "Cal. Penal Code 632(a)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Only telephonic sellers that make the listed offers must register with the Attorney General",
+    "citation": "Cal. Bus. & Prof. Code 17511.1, 17511.3",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "CO": {
+   "name": "Colorado",
+   "timeZones": [
+    "America/Denver"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "state",
+    "summary": "The Colorado no call list includes Colorado numbers from the national registry",
+    "citation": "C.R.S. 6-1-904, 6-1-905"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Autodialed prerecorded sales messages need an existing business relationship and consent",
+    "citation": "C.R.S. 18-9-311"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "The consent of one party to the call is enough",
+    "citation": "C.R.S. 18-9-303, 18-9-304"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register with the Attorney General. Also register separately for the Colorado no call program",
+    "citation": "C.R.S. 6-1-303; 6-1-904(1)(b)",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "CT": {
+   "name": "Connecticut",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     9,
+     20
+    ],
+    "sat": [
+     9,
+     20
+    ],
+    "sun": [
+     9,
+     20
+    ],
+    "holidays": false,
+    "source": {
+     "label": "Conn. Gen. Stat. § 42-288a(c)",
+     "url": "https://www.cga.ct.gov/current/pub/chap_743m.htm"
+    }
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "State listing is identical to the National Do Not Call Registry",
+    "citation": "Conn. Gen. Stat. 42-288a(a)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Telephonic sales calls need prior express written consent. This includes automated calls",
+    "citation": "Conn. Gen. Stat. 42-288a(l); 42-284(18)"
+   },
+   "recordingConsent": {
+    "status": "all",
+    "summary": "Civil statute: get the consent of all parties, give a recorded verbal notice, or use an automatic warning tone",
+    "citation": "Conn. Gen. Stat. 52-570d"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "licensedAgentExemption": {
+    "text": "No licensed-agent exemption found.",
+    "source": {
+     "label": "Polca, state telemarketing laws for insurance agents",
+     "url": "https://polca.ai/guides/state-telemarketing-laws",
+     "checked": "2026-11-03"
+    }
+   },
+   "registration": {
+    "status": "none",
+    "summary": "No telemarketer registration provision found in chapter 743m",
+    "citation": "Conn. Gen. Stat. ch. 743m",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "DE": {
+   "name": "Delaware",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "none",
+    "summary": "No state list found. The Justice Department points to the national registry",
+    "citation": "6 Del. C. ch. 25A"
+   },
+   "automatedCalls": {
+    "status": "none",
+    "summary": "No automated or prerecorded call statute found in chapter 25A",
+    "citation": "6 Del. C. ch. 25A"
+   },
+   "recordingConsent": {
+    "status": "unconfirmed",
+    "summary": "The wiretap law allows the consent of one party. A privacy statute requires the consent of all parties",
+    "citation": "11 Del. C. 2402(c)(4); 11 Del. C. 1335(a)(4)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Get a certificate from the Department of Justice Consumer Protection Unit before you start telemarketing",
+    "citation": "6 Del. C. 2503A",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "DC": {
+   "name": "District of Columbia",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   }
+  },
+  "FL": {
+   "name": "Florida",
+   "timeZones": [
+    "America/New_York",
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     8,
+     20
+    ],
+    "sat": [
+     8,
+     20
+    ],
+    "sun": [
+     8,
+     20
+    ],
+    "holidays": false,
+    "source": {
+     "label": "Fla. Stat. § 501.616(6)",
+     "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.616.html"
+    },
+    "note": "This window applies to licensed insurance agents too (Fla. Stat. § 501.604)."
+   },
+   "callCap": {
+    "perDay": 3,
+    "text": "Make no more than 3 sales calls to the same person on the same subject in 24 hours. The limit includes calls from all of your phone numbers.",
+    "source": {
+     "label": "Fla. Stat. § 501.616(6)",
+     "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.616.html"
+    }
+   },
+   "stateDncList": {
+    "status": "state",
+    "summary": "The Department list includes Florida numbers from the national registry",
+    "citation": "Fla. Stat. 501.059(3), (4)",
+    "exemptions": {
+     "ebr": true,
+     "writtenConsent": "request-only",
+     "text": "Florida's list exempts calls that the person expressly requested. It also exempts calls to people with whom you have a prior or existing business relationship. Written consent for automated calls is not an exemption by itself. If the person asked your agency to call, keep a record of that request.",
+     "citation": "Fla. Stat. § 501.059(1)(k), (4)",
+     "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.059.html",
+     "checked": "2026-11-27"
+    }
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Automated or recorded sales calls need prior express written consent",
+    "citation": "Fla. Stat. 501.059(8)(a)"
+   },
+   "recordingConsent": {
+    "status": "all",
+    "summary": "Interception is lawful when all parties give prior consent",
+    "citation": "Fla. Stat. 934.03(2)(d)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "licensedAgentExemption": {
+    "text": "Licensed agents do not need the Florida telemarketing license. But the Florida calling hours and the 3-call limit apply to them (Fla. Stat. § 501.604(8)).",
+    "source": {
+     "label": "Polca, state telemarketing laws for insurance agents",
+     "url": "https://polca.ai/guides/state-telemarketing-laws",
+     "checked": "2026-11-03"
+    }
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Get a license from the Department of Agriculture and Consumer Services before you do business",
+    "citation": "Fla. Stat. 501.605(1)",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   },
+   "textRules": {
+    "text": "Florida's law covers calls, texts and voicemail drops. Autodialed or prerecorded sales contacts need written consent. The consent must name you, include the phone number that it covers, and have a signature (a checked box counts). The law presumes that calls to a Florida area code reach a Florida resident. Before a person can sue about texts, the person must reply STOP. You then have 15 days to stop the texts.",
+    "citation": "Fla. Stat. § 501.059(1)(g), (8)(a), (8)(d), (10)(c)",
+    "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.059.html"
+   }
+  },
+  "GA": {
+   "name": "Georgia",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "The PSC incorporates Georgia numbers from the national database",
+    "citation": "Ga. Comp. R. & Regs. 515-14-1-.04(a), (c)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "PSC rule: recorded message devices need a permit and prior consent",
+    "citation": "Ga. Comp. R. & Regs. 515-12-1-.32(2), (4)(a); authority O.C.G.A. 46-5-23"
+   },
+   "recordingConsent": {
+    "status": "unconfirmed",
+    "summary": "We did not verify the Georgia statute on consent to record from an official site",
+    "citation": ""
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Only automatic dialers that play recorded announcements need a PSC permit",
+    "citation": "Ga. Comp. R. & Regs. 515-12-1-.32(2)",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "HI": {
+   "name": "Hawaii",
+   "timeZones": [
+    "Pacific/Honolulu"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "A call that breaks the national registry rules is also a state violation",
+    "citation": "HRS 481P-2(a)(11)"
+   },
+   "automatedCalls": {
+    "status": "none",
+    "summary": "No automated or prerecorded call statute found in chapter 481P",
+    "citation": "HRS ch. 481P"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party to the call, or a person with one party's prior consent, can record",
+    "citation": "HRS 803-42(b)(3)(A)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "none",
+    "summary": "Chapter 481P has no registration section",
+    "citation": "HRS ch. 481P",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "ID": {
+   "name": "Idaho",
+   "timeZones": [
+    "America/Boise",
+    "America/Los_Angeles"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "Idaho law lets the national registry serve as its list",
+    "citation": "Idaho Code 48-1003A(1)(b)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Automated messages must start with disclosures. No consent rule found",
+    "citation": "Idaho Code 48-1003C"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "It is lawful to record when one party gives prior consent",
+    "citation": "Idaho Code 18-6702(2)(d)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register with the Attorney General at least 10 days before you make calls",
+    "citation": "Idaho Code 48-1004(1)(a)",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "IL": {
+   "name": "Illinois",
+   "timeZones": [
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "none",
+    "summary": "The state repealed its registry in 2018. The Attorney General points to the national registry",
+    "citation": "815 ILCS 402 (repealed by P.A. 100-621); Illinois Attorney General fact sheet"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Recorded sales messages from an autodialer need the consent of the called party",
+    "citation": "815 ILCS 305/30(b)"
+   },
+   "recordingConsent": {
+    "status": "all",
+    "summary": "To record a private conversation in secret, you need the consent of all parties",
+    "citation": "720 ILCS 5/14-2(a)(2)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "none",
+    "summary": "No telemarketer registration in Illinois telephone solicitation or dialer acts",
+    "citation": "815 ILCS 305 and 815 ILCS 413 reviewed",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "IN": {
+   "name": "Indiana",
+   "timeZones": [
+    "America/Indiana/Indianapolis",
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "state",
+    "summary": "The Attorney General updates the list every quarter. Texts count as sales calls",
+    "citation": "Ind. Code 24-4.7-3-1, 24-4.7-4-1",
+    "exemptions": {
+     "ebr": false,
+     "writtenConsent": "request-only",
+     "text": "Indiana's list has no exemption for existing customers or for written consent. The general exemption is a call that the person expressly requested. If the person asked your agency to call, keep a record of that request. If not, do not call.",
+     "citation": "Ind. Code § 24-4.7-1-1(1), § 24-4.7-4-1",
+     "url": "https://law.justia.com/codes/indiana/title-24/article-4-7/chapter-1/section-24-4-7-1-1/",
+     "checked": "2026-11-27"
+    }
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Automated messages need consent or a live operator first",
+    "citation": "Ind. Code 24-5-14-5"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "The consent of the sender or the receiver is enough",
+    "citation": "Ind. Code 35-31.5-2-176"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "licensedAgentExemption": {
+    "text": "The Indiana Do Not Call list law exempts calls that the individual licensee makes when the licensee solicits for an insurer. The Indiana autodialer law does not exempt these calls. Calls from unlicensed setters or call centers are not exempt.",
+    "waivesStateDnc": true,
+    "source": {
+     "label": "Ind. Code § 24-4.7-1-1(5)",
+     "url": "https://iga.in.gov/ic/2026/Title_24/Article_4.7/Chapter_1.pdf",
+     "checked": "2026-11-27"
+    }
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Only sellers that use the sales pitches in the statute must register",
+    "citation": "Ind. Code 24-5-12-8, 24-5-12-10",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "IA": {
+   "name": "Iowa",
+   "timeZones": [
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "none",
+    "summary": "No state list found. The utilities commission points to the national registry",
+    "citation": "Iowa Utilities Commission, Do Not Call Registry page"
+   },
+   "automatedCalls": {
+    "status": "none",
+    "summary": "Iowa repealed its former section 476.57 on automatic dialers in 2018",
+    "citation": "Iowa Code 476.57 (repealed by 2018 Iowa Acts, ch. 1160)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party, or a person with the consent of one party, can record",
+    "citation": "Iowa Code 808B.2(2)(c)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "none",
+    "summary": "No telemarketer registration found in the Iowa Code",
+    "citation": "Iowa Code 2026, ch. 714, 714A to 714I, 476, 555A searched",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "KS": {
+   "name": "Kansas",
+   "timeZones": [
+    "America/Chicago",
+    "America/Denver"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "Statute designates the FTC national list as the Kansas list",
+    "citation": "K.S.A. 50-670a(l)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Messages from automated devices can only give identification. They cannot contain an advertisement",
+    "citation": "K.S.A. 50-670(b)(6)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "Breach of privacy includes interception without the consent of the sender or the receiver",
+    "citation": "K.S.A. 21-6101(a)(1)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "none",
+    "summary": "No telemarketer registration found in K.S.A. chapter 50",
+    "citation": "K.S.A. ch. 50 section index reviewed",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "KY": {
+   "name": "Kentucky",
+   "timeZones": [
+    "America/New_York",
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     10,
+     21
+    ],
+    "sat": [
+     10,
+     21
+    ],
+    "sun": [
+     10,
+     21
+    ],
+    "holidays": false,
+    "source": {
+     "label": "KRS 367.46955(16)",
+     "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=48885"
+    },
+    "note": "Do not let a call ring for more than 30 seconds."
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "The zero call list is the FTC national Do Not Call Registry",
+    "citation": "KRS 367.46951(14); KRS 367.46955(15)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Prerecorded voice solicitations to homes need prior express consent",
+    "citation": "KRS 367.46955(18)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "Eavesdropping means to record without the consent of at least one party",
+    "citation": "KRS 526.010; KRS 526.020"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Telemarketing companies must register with the Attorney General 10 days before they do business",
+    "citation": "KRS 367.46971(1)",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "LA": {
+   "name": "Louisiana",
+   "timeZones": [
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     8,
+     20
+    ],
+    "sat": [
+     8,
+     20
+    ],
+    "sun": null,
+    "holidays": true,
+    "source": {
+     "label": "LPSC Do Not Call General Order, § V(A)(2)",
+     "url": "https://www.lpsc.louisiana.gov/docs/DNC/DNCGeneralOrder.pdf"
+    }
+   },
+   "stateDncList": {
+    "status": "state",
+    "summary": "The commission list includes Louisiana numbers on the national registry",
+    "citation": "La. R.S. 45:844.13(A)(2), 45:844.14(C)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Calls from automatic dialers need prior consent and a commission permit",
+    "citation": "La. R.S. 45:811 to 45:813"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "The wiretap law requires the consent of one party. A commission order adds notice and permission rules",
+    "citation": "La. R.S. 15:1303(C)(4)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "licensedAgentExemption": {
+    "text": "No licensed-agent exemption found. Public Service Commission registration applies to licensed agents.",
+    "source": {
+     "label": "Polca, state telemarketing laws for insurance agents",
+     "url": "https://polca.ai/guides/state-telemarketing-laws",
+     "checked": "2026-11-03"
+    }
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register with the Public Service Commission to get the list",
+    "citation": "La. R.S. 45:844.14(A)(3)(b)",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "ME": {
+   "name": "Maine",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "automatedHours": {
+    "week": [
+     9,
+     17
+    ],
+    "sat": null,
+    "sun": null,
+    "cap": "One completed automated solicitation per number in each 8-hour period.",
+    "source": {
+     "label": "10 M.R.S. § 1498",
+     "url": "https://legislature.maine.gov/statutes/10/title10sec1498.html"
+    }
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "Statute lets the national registry serve as Maine's registry",
+    "citation": "10 M.R.S. 1499-B(4)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Automated or prerecorded solicitation calls need prior written express consent",
+    "citation": "10 M.R.S. 1498(2), (6)(E)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party, or a person that a party authorized, can record",
+    "citation": "15 M.R.S. 709(4), 710(1)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Transient sellers without a Maine place of business need a license",
+    "citation": "32 M.R.S. 14701(8), 14702",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "MD": {
+   "name": "Maryland",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     20
+    ],
+    "sat": [
+     8,
+     20
+    ],
+    "sun": [
+     8,
+     20
+    ],
+    "holidays": false,
+    "source": {
+     "label": "Md. Code, Com. Law § 14-4502(c)",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4502&enactments=false"
+    }
+   },
+   "callCap": {
+    "perDay": 3,
+    "text": "Make no more than 3 sales calls to the same person on the same subject in 24 hours. The limit includes calls from all of your phone numbers.",
+    "source": {
+     "label": "Md. Code, Com. Law § 14-4502(c)",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4502&enactments=false"
+    }
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "State law makes federal do not call violations state violations",
+    "citation": "Md. Code, Com. Law 14-3201"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Automated or recorded solicitations need prior express written consent",
+    "citation": "Md. Code, Com. Law 14-4502(a)(3)"
+   },
+   "recordingConsent": {
+    "status": "all",
+    "summary": "A party can record when all parties give prior consent",
+    "citation": "Md. Code, Cts. & Jud. Proc. 10-402(c)(3)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "licensedAgentExemption": {
+    "text": "No licensed-agent exemption found.",
+    "source": {
+     "label": "Polca, state telemarketing laws for insurance agents",
+     "url": "https://polca.ai/guides/state-telemarketing-laws",
+     "checked": "2026-11-03"
+    }
+   },
+   "registration": {
+    "status": "none",
+    "summary": "No registration found in the Maryland telemarketing statutes that we reviewed",
+    "citation": "Md. Code, Com. Law 14-2201 to 14-2205, 14-3201, 14-4501 to 14-4503",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "MA": {
+   "name": "Massachusetts",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     20
+    ],
+    "sat": [
+     8,
+     20
+    ],
+    "sun": [
+     8,
+     20
+    ],
+    "holidays": false,
+    "source": {
+     "label": "M.G.L. c. 159C, § 3",
+     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter159C/Section3"
+    }
+   },
+   "stateDncList": {
+    "status": "state",
+    "summary": "State registry includes Massachusetts enrollees in the national registry",
+    "citation": "Mass. Gen. Laws c. 159C, secs. 2, 7; 201 CMR 12.03"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Do not make unsolicited sales calls with a recorded message device",
+    "citation": "Mass. Gen. Laws c. 159C, sec. 3(iv)"
+   },
+   "recordingConsent": {
+    "status": "all",
+    "summary": "To record in secret, you need prior authority from all parties",
+    "citation": "Mass. Gen. Laws c. 272, sec. 99(B)(4)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register each year with the Office of Consumer Affairs before you solicit",
+    "citation": "201 CMR 12.04",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "MI": {
+   "name": "Michigan",
+   "timeZones": [
+    "America/Detroit",
+    "America/Menominee"
+   ],
+   "hours": {
+    "week": [
+     9,
+     21
+    ],
+    "sat": [
+     9,
+     21
+    ],
+    "sun": [
+     9,
+     21
+    ],
+    "holidays": false,
+    "source": {
+     "label": "MCL 750.540e(1)(f)",
+     "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-750-540e"
+    },
+    "note": "This is a conservative window. MCL 750.540e is a criminal statute against calls made to annoy. Some sources say that Michigan has no calling-hours rule. We keep 9 a.m. to 9 p.m. as the safe window."
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "Michigan law designates the federal list as the Michigan do not call list",
+    "citation": "MCL 445.111a(5)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Do not make a telephone solicitation with a recorded message, in whole or in part",
+    "citation": "MCL 445.111a(1)"
+   },
+   "recordingConsent": {
+    "status": "all",
+    "summary": "The statute bars eavesdropping on private conversations without the consent of all parties",
+    "citation": "MCL 750.539a(2); MCL 750.539c"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "none",
+    "summary": "No telemarketer registration found in the Home Solicitation Sales Act",
+    "citation": "MCL 445.111 to 445.117 reviewed",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "MN": {
+   "name": "Minnesota",
+   "timeZones": [
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     9,
+     21
+    ],
+    "sat": [
+     9,
+     21
+    ],
+    "sun": [
+     9,
+     21
+    ],
+    "holidays": false,
+    "source": {
+     "label": "Minn. Stat. § 325E.30",
+     "url": "https://www.revisor.mn.gov/statutes/cite/325E.30"
+    }
+   },
+   "stateDncList": {
+    "status": "none",
+    "summary": "State no call list sections expired December 31, 2012",
+    "citation": "Minn. Laws 2009, ch. 178, art. 1, sec. 61"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Automated voice messages need prior consent, or a live operator must get consent first",
+    "citation": "Minn. Stat. 325E.27"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party, or a person with the consent of one party, can record if the purpose is not criminal or tortious",
+    "citation": "Minn. Stat. 626A.02, subd. 2(d)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "none",
+    "summary": "No telemarketer registration found in chapters 325E and 325G",
+    "citation": "Minn. Stat. ch. 325E, 325G",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "MS": {
+   "name": "Mississippi",
+   "timeZones": [
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     9,
+     20
+    ],
+    "sat": [
+     9,
+     20
+    ],
+    "sun": null,
+    "holidays": false,
+    "source": {
+     "label": "Miss. Code § 77-3-723(1); PSC Rule 28",
+     "url": "https://billstatus.ls.state.ms.us/documents/2024/html/HB/1300-1399/HB1350SG.htm"
+    },
+    "note": "The statute uses Central Standard Time. This window satisfies the statute all year."
+   },
+   "stateDncList": {
+    "status": "state",
+    "summary": "The Public Service Commission keeps the Mississippi No-Call list",
+    "citation": "Miss. Code Ann. § 77-3-705"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Use recorded message dialers only when you have an established business relationship",
+    "citation": "Miss. Code Ann. 77-3-723(2)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party, or a person with the consent of one party, can intercept",
+    "citation": "Miss. Code Ann. 41-29-531(e)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "licensedAgentExemption": {
+    "text": "Licensed agents do not have to register. The calling hours and the Sunday ban still apply. Mississippi bans Medicare Advantage solicitations.",
+    "source": {
+     "label": "Polca, state telemarketing laws for insurance agents",
+     "url": "https://polca.ai/guides/state-telemarketing-laws",
+     "checked": "2026-11-03"
+    }
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register each year with the Attorney General before you solicit",
+    "citation": "Miss. Code Ann. 77-3-713, 77-3-605",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "MO": {
+   "name": "Missouri",
+   "timeZones": [
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "state",
+    "summary": "The Attorney General No Call list includes Missouri numbers from the national database",
+    "citation": "RSMo 407.1098; RSMo 407.1101(3)"
+   },
+   "automatedCalls": {
+    "status": "none",
+    "summary": "No consent rule found. A call with a recorded voice must say so at the start",
+    "citation": "RSMo 407.1068 to 407.1110 reviewed; RSMo 407.1073.1(5)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party to the call, or a person with one party's prior consent, can record",
+    "citation": "RSMo 542.402.2(3)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "none",
+    "summary": "The only registration found is to get the Attorney General's No Call list",
+    "citation": "RSMo 407.1068 to 407.1110 reviewed; chapter 407 index",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "MT": {
+   "name": "Montana",
+   "timeZones": [
+    "America/Denver"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "Rule makes the national list the state do not call database",
+    "citation": "Admin. R. Mont. 23.19.507; Mont. Code Ann. 30-14-1603"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Automatic dialers with recorded sales messages have limits. An exception applies when a live operator gets permission first",
+    "citation": "Mont. Code Ann. 45-8-216"
+   },
+   "recordingConsent": {
+    "status": "all",
+    "summary": "To record with a hidden device, all parties must know. A warning is enough",
+    "citation": "Mont. Code Ann. 45-8-213(1)(c), (2)(a)(iii)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register with the Department of Justice unless you are exempt. Renew the registration each year",
+    "citation": "Mont. Code Ann. 30-14-1404",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "NE": {
+   "name": "Nebraska",
+   "timeZones": [
+    "America/Chicago",
+    "America/Denver"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "none",
+    "summary": "No state list found. Automated callers must keep company lists",
+    "citation": "Neb. Rev. Stat. 86-248(1)(b), (2)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Recorded message sales calls need a permit and a filed script, and have limits",
+    "citation": "Neb. Rev. Stat. 86-244, 86-250"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party, or a person with the consent of one party, can intercept",
+    "citation": "Neb. Rev. Stat. 86-290(2)(c)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Only automatic dialers that play recorded announcements need a Public Service Commission permit",
+    "citation": "Neb. Rev. Stat. 86-250",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "NV": {
+   "name": "Nevada",
+   "timeZones": [
+    "America/Los_Angeles",
+    "America/Denver"
+   ],
+   "hours": {
+    "week": [
+     9,
+     20
+    ],
+    "sat": [
+     9,
+     20
+    ],
+    "sun": [
+     9,
+     20
+    ],
+    "holidays": false,
+    "source": {
+     "label": "NRS 598.0918(3)",
+     "url": "https://www.leg.state.nv.us/nrs/nrs-598.html#NRS598Sec0918"
+    }
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "An Attorney General determination adopts the Nevada portion of the national registry",
+    "citation": "NRS 228.540, 228.590"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "A natural voice must explain the call before the recorded message",
+    "citation": "NRS 597.814"
+   },
+   "recordingConsent": {
+    "status": "all",
+    "summary": "To record a phone call, you need the consent of every party (Lane v. Allstate, 1998)",
+    "citation": "NRS 200.620; Lane v. Allstate Ins. Co., 969 P.2d 938 (Nev. 1998)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Only sellers that use premium, investment, and similar pitches under chapter 599B must register",
+    "citation": "NRS 599B.010, 599B.080",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "NH": {
+   "name": "New Hampshire",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "State law bars sales calls to numbers on the federal registry",
+    "citation": "N.H. Rev. Stat. Ann. 359-E:7(VII), 359-E:8(I)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Automatic prerecorded message dialers have registration, disclosure and disconnect rules",
+    "citation": "N.H. Rev. Stat. Ann. 359-E:2 to 359-E:5"
+   },
+   "recordingConsent": {
+    "status": "all",
+    "summary": "All parties to the communication must consent",
+    "citation": "N.H. Rev. Stat. Ann. 570-A:2"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Only callers that use automatic prerecorded message dialers for solicitation must register first",
+    "citation": "N.H. Rev. Stat. Ann. 359-E:2",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "NJ": {
+   "name": "New Jersey",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "Division fact sheet: federal registry numbers are on the state list",
+    "citation": "N.J.S.A. 56:8-127; Division of Consumer Affairs fact sheet"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "An operator must get consent before a recorded message plays",
+    "citation": "N.J.S.A. 48:17-28"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party to the call, or a person with one party's prior consent, can record",
+    "citation": "N.J.S.A. 2A:156A-4(d)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register each year with the Division of Consumer Affairs",
+    "citation": "N.J.S.A. 56:8-121",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "NM": {
+   "name": "New Mexico",
+   "timeZones": [
+    "America/Denver"
+   ],
+   "hours": {
+    "week": [
+     9,
+     21
+    ],
+    "sat": [
+     9,
+     21
+    ],
+    "sun": [
+     9,
+     21
+    ],
+    "holidays": false,
+    "source": {
+     "label": "NMSA § 57-12-22(B)(5)",
+     "url": "https://law.justia.com/codes/new-mexico/chapter-57/article-12/section-57-12-22/"
+    }
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "It is unlawful to solicit residential numbers that are on the list for three months or more",
+    "citation": "NMSA 1978, 57-12-22(C)(1)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Prerecorded sales calls need an existing business relationship and consent",
+    "citation": "NMSA 1978, 57-12-22(A)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "The consent of a sender or an intended recipient is enough",
+    "citation": "NMSA 1978, 30-12-1(C)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "none",
+    "summary": "No telemarketer registration found in NMSA chapter 57",
+    "citation": "NMSA 1978, ch. 57",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "NY": {
+   "name": "New York",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "State rule makes the national registry New York's registry",
+    "citation": "19 NYCRR 220.1; N.Y. Gen. Bus. Law 399-z(4)(b), (5)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Prerecorded sales calls need a signed written agreement from the customer",
+    "citation": "N.Y. Gen. Bus. Law 399-z(6)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "The sender or the receiver can give consent. Sales calls must tell the person that you record the call",
+    "citation": "N.Y. Penal Law 250.00, 250.05"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Certificate of registration and bond from the Secretary of State",
+    "citation": "N.Y. Gen. Bus. Law 399-pp(3), (4)",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "NC": {
+   "name": "North Carolina",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "State law defines its registry as the FTC registry",
+    "citation": "N.C. Gen. Stat. 75-101(3); 75-102(a)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Do not use recorded message dialers for unsolicited calls. Some exceptions apply",
+    "citation": "N.C. Gen. Stat. 75-104"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "Interception without the consent of at least one party is a crime",
+    "citation": "N.C. Gen. Stat. 15A-287(a)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Telephonic sellers must register with the Secretary of State. Many exemptions apply",
+    "citation": "N.C. Gen. Stat. 66-260(11), 66-261",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "ND": {
+   "name": "North Dakota",
+   "timeZones": [
+    "America/Chicago",
+    "America/Denver"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "The Attorney General says that one registration covers the state and national lists",
+    "citation": "N.D. Cent. Code 51-28-06, 51-28-09"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Prerecorded messages need consent or a live operator first",
+    "citation": "N.D. Cent. Code 51-28-02"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party to the call, or a person with one party's prior consent, can record",
+    "citation": "N.D. Cent. Code 12.1-15-02(3)(c)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "none",
+    "summary": "No telemarketer registration found in the Title 51 chapters that we reviewed",
+    "citation": "N.D. Cent. Code title 51, ch. 51-28 searched",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "OH": {
+   "name": "Ohio",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "none",
+    "summary": "Attorney General says Ohio has no separate do not call law",
+    "citation": "Ohio Attorney General, Telemarketing and Do Not Call Registry guide"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "State law bars violations of the TCPA and the Telemarketing Sales Rule",
+    "citation": "Ohio Rev. Code 109.87(B)(1)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party to the call, or a person with one party's prior consent, can record",
+    "citation": "Ohio Rev. Code 2933.52(B)(4)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register with the Attorney General and file a surety bond",
+    "citation": "Ohio Rev. Code 4719.02, 4719.04",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "OK": {
+   "name": "Oklahoma",
+   "timeZones": [
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     8,
+     20
+    ],
+    "sat": [
+     8,
+     20
+    ],
+    "sun": [
+     8,
+     20
+    ],
+    "holidays": false,
+    "source": {
+     "label": "15 O.S. § 775C.4(A)",
+     "url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=492651"
+    }
+   },
+   "callCap": {
+    "perDay": 3,
+    "text": "Make no more than 3 sales calls to the same person on the same subject in 24 hours. The limit includes calls from all of your phone numbers.",
+    "source": {
+     "label": "15 O.S. § 775C.4(A)",
+     "url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=492651"
+    }
+   },
+   "stateDncList": {
+    "status": "state",
+    "summary": "The Attorney General keeps a statewide registry. It covers calls and text messages",
+    "citation": "Okla. Stat. tit. 15, 775B.3"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Automated or recorded message sales calls need prior express written consent",
+    "citation": "Okla. Stat. tit. 15, 775C.3(A)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party to the call, or a person with one party's prior consent, can record",
+    "citation": "Okla. Stat. tit. 13, 176.4(5)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "licensedAgentExemption": {
+    "text": "The Oklahoma Telephone Solicitation Act exempts licensed agents who solicit within their license. Its 8 p.m. cutoff, 3-call limit and written-consent rule do not apply to them. The state Do Not Call list (Telemarketer Restriction Act) has no insurance exemption.",
+    "waivesHours": true,
+    "waivesCap": true,
+    "source": {
+     "label": "15 O.S. § 775C.5(8)",
+     "url": "https://law.justia.com/codes/oklahoma/title-15/section-15-775c-5/",
+     "checked": "2026-11-27"
+    }
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Commercial telephone sellers must register with the Attorney General 10 days before they do business",
+    "citation": "Okla. Stat. tit. 15, 775A.3(A)",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "OR": {
+   "name": "Oregon",
+   "timeZones": [
+    "America/Los_Angeles",
+    "America/Boise"
+   ],
+   "hours": {
+    "week": [
+     8,
+     20
+    ],
+    "sat": [
+     8,
+     20
+    ],
+    "sun": [
+     8,
+     20
+    ],
+    "holidays": false,
+    "source": {
+     "label": "ORS 646.563(1)(b)",
+     "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors646.html"
+    },
+    "note": "Texts count as solicitations since January 1, 2026."
+   },
+   "callCap": {
+    "perDay": 3,
+    "text": "Make no more than 3 solicitations (calls and texts) to a party in 24 hours. This limit does not apply when you have an established business relationship. Automated dialers: 3 calls in 24 hours.",
+    "source": {
+     "label": "ORS 646.563(1)(b)",
+     "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors646.html"
+    }
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "State law bars solicitations to numbers on the designated federal registry",
+    "citation": "Or. Rev. Stat. 646.569, 646.572"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Rules apply to automatic dialers that play recorded announcements. The rules also cover texts",
+    "citation": "Or. Rev. Stat. 646A.370 to 646A.374"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "For phone calls, one participant must consent. For video conferences, tell all participants",
+    "citation": "Or. Rev. Stat. 165.540(1)(a), (c)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "ebrWaivesHoursAndCap": {
+    "text": "Oregon waives its hours and its 3-per-24-hours cap when you have an established business relationship. This means a transaction in the last 18 months (an inquiry does not count). Callers can rely on the area code of a mobile number to decide if the person is in Oregon.",
+    "purchaseDays": 540,
+    "source": {
+     "label": "ORS 646.563 (HB 3865, effective Jan 1, 2026)",
+     "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orLaw0580.pdf",
+     "checked": "2026-11-27"
+    }
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Telephonic sellers that make the listed offers must register with the Department of Justice",
+    "citation": "Or. Rev. Stat. 646.551, 646.553",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "PA": {
+   "name": "Pennsylvania",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     9,
+     19
+    ],
+    "sat": [
+     9,
+     19
+    ],
+    "sun": null,
+    "holidays": true,
+    "source": {
+     "label": "Act 47 of 2026 (SB 992)",
+     "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=2026&SessInd=0&ActNum=0047"
+    },
+    "note": "The window covers calls, texts, voicemails and ringless voicemails."
+   },
+   "stateDncList": {
+    "status": "state",
+    "summary": "The Attorney General list covers residential, wireless and business numbers",
+    "citation": "73 P.S. 2245.2"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Robocall opt-out rules apply now. Written consent becomes necessary when Act 47 takes effect",
+    "citation": "73 P.S. 2245(a)(11), 2245.2(l)"
+   },
+   "recordingConsent": {
+    "status": "all",
+    "summary": "Narrow exceptions apply to telemarketing calls recorded for training, and to call recipients",
+    "citation": "18 Pa.C.S. 5704(4), (15), (19)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "licensedAgentExemption": {
+    "text": "Licensed businesses do not have to register. All other rules apply to them.",
+    "source": {
+     "label": "Polca, state telemarketing laws for insurance agents",
+     "url": "https://polca.ai/guides/state-telemarketing-laws",
+     "checked": "2026-11-03"
+    }
+   },
+   "consentWaivesHours": {
+    "text": "Act 47 excludes two types of calls from \"telephone solicitation\". These are calls with prior express written consent and calls within a 12-month established business relationship. The 9 a.m. to 7 p.m. window, the Sunday ban and the holiday ban do not apply to these calls.",
+    "source": {
+     "label": "73 P.S. § 2242 (as amended by Act 47 of 2026)",
+     "url": "https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1996/0/0147..HTM",
+     "checked": "2026-11-27"
+    },
+    "relationshipDays": 365
+   },
+   "textRules": {
+    "text": "Pennsylvania covers calls, texts, voicemails and ringless voicemails.",
+    "citation": "73 P.S. § 2242 (Act 47 of 2026)"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register with the Attorney General 30 days before you do business. You must also have a bond",
+    "citation": "73 P.S. 2243, 2244",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "RI": {
+   "name": "Rhode Island",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     9,
+     18
+    ],
+    "sat": [
+     10,
+     17
+    ],
+    "sun": null,
+    "holidays": true,
+    "source": {
+     "label": "R.I. Gen. Laws § 5-61-3.6",
+     "url": "http://webserver.rilegislature.gov/Statutes/TITLE5/5-61/5-61-3.6.htm"
+    },
+    "note": "The chapter gives a narrow definition of a covered seller. Ask counsel if it applies to your agency."
+   },
+   "stateDncList": {
+    "status": "none",
+    "summary": "No state list. Sellers keep company do not call lists",
+    "citation": "R.I. Gen. Laws 5-61-3.5(a)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Recorded message devices need consent or a live operator first",
+    "citation": "R.I. Gen. Laws 5-61-3.4"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party to the call, or a person with one party's prior consent, can record",
+    "citation": "R.I. Gen. Laws 11-35-21(c)(3)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Telephonic sellers must register with the Attorney General 10 days before they do business",
+    "citation": "R.I. Gen. Laws 5-61-3",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "SC": {
+   "name": "South Carolina",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "State law bars solicitations to numbers on the national registry",
+    "citation": "S.C. Code 37-21-70(B)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "If no live agent is on the line within 2 seconds of the greeting, play a recorded message. The message must identify the caller and give a key-press opt-out",
+    "citation": "S.C. Code § 37-21-60"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party to the call, or a person with one party's prior consent, can record",
+    "citation": "S.C. Code 17-30-30(C)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "none",
+    "summary": "No telemarketer registration in the Telephone Privacy Protection Act",
+    "citation": "S.C. Code ch. 37-21",
+    "source": "Checked against the statute, 2026-11-27"
+   },
+   "textRules": {
+    "text": "South Carolina's law covers texts as well as calls. It applies to all wireless numbers with a South Carolina area code. Honor an opt-out for 5 years. Damages are $1,000 per violation.",
+    "citation": "S.C. Code § 37-21-20(6), 37-21-70(A), 37-21-80",
+    "url": "https://www.scstatehouse.gov/code/t37c021.php"
+   },
+   "licensedAgentExemption": {
+    "text": "The Telephone Privacy Protection Act excludes \"calls by institutions licensed and regulated under Title 38\" (insurance). This exclusion clearly covers insurers. It is not clear if it covers individual agents and call centers, so follow the Act anyway. Federal rules apply in all cases.",
+    "source": {
+     "label": "S.C. Code § 37-21-20(6)(c)",
+     "url": "https://www.scstatehouse.gov/code/t37c021.php",
+     "checked": "2026-11-27"
+    }
+   }
+  },
+  "SD": {
+   "name": "South Dakota",
+   "timeZones": [
+    "America/Chicago",
+    "America/Denver"
+   ],
+   "hours": {
+    "week": [
+     9,
+     21
+    ],
+    "sat": [
+     9,
+     21
+    ],
+    "sun": null,
+    "holidays": false,
+    "source": {
+     "label": "SDCL 37-30A-3(2)",
+     "url": "https://sdlegislature.gov/Statutes/37-30A-3"
+    }
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "The commission uses the South Dakota numbers on the federal registry as its register",
+    "citation": "ARSD 20:10:35:02; SDCL 49-31-103"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Recorded message dialers: register first, call on weekdays only, and do not call cell phones",
+    "citation": "SDCL 37-30-25 to 37-30-28"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "The consent of the sender or the receiver is enough",
+    "citation": "SDCL 23A-35A-20"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register each year with the Public Utilities Commission before you make unsolicited residential calls",
+    "citation": "SDCL 49-31-105; ARSD 20:10:35:08 to 20:10:35:10",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "TN": {
+   "name": "Tennessee",
+   "timeZones": [
+    "America/Chicago",
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "state",
+    "summary": "The commission register includes Tennessee numbers from the federal registry",
+    "citation": "Tenn. Comp. R. & Regs. 1220-04-11-.03"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Since July 2026, prerecorded message solicitations have a monthly cap, and you must keep records",
+    "citation": "Tenn. Code Ann. 65-4-411 (2026 Tenn. Pub. Acts ch. 1029)"
+   },
+   "recordingConsent": {
+    "status": "unconfirmed",
+    "summary": "We did not verify the Tennessee statute on consent to record from an official site",
+    "citation": ""
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register with the Public Utility Commission. The annual fee is due May 1",
+    "citation": "Tenn. Comp. R. & Regs. 1220-04-11-.04",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "TX": {
+   "name": "Texas",
+   "timeZones": [
+    "America/Chicago",
+    "America/Denver"
+   ],
+   "hours": {
+    "week": [
+     9,
+     21
+    ],
+    "sat": [
+     9,
+     21
+    ],
+    "sun": [
+     12,
+     21
+    ],
+    "holidays": false,
+    "source": {
+     "label": "Tex. Bus. & Com. Code § 301.051(b)(2)",
+     "url": "https://statutes.capitol.texas.gov/Docs/BC/htm/BC.301.htm"
+    },
+    "note": "This window does not apply to calls that the consumer expressly requested."
+   },
+   "stateDncList": {
+    "status": "state",
+    "summary": "The PUC Texas no call list includes the Texas numbers on the national registry",
+    "citation": "Tex. Bus. & Com. Code 304.051"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Sales calls need consent when the mobile user pays for the call. State law lets people sue for TCPA violations",
+    "citation": "Tex. Bus. & Com. Code 305.001, 305.053"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party to the call, or a person with one party's prior consent, can record",
+    "citation": "Tex. Penal Code 16.02(c)(4)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "licensedAgentExemption": {
+    "text": "Licensed agents do not have to register. The no-call list exemption is narrow and does not include autodialed calls.",
+    "source": {
+     "label": "Polca, state telemarketing laws for insurance agents",
+     "url": "https://polca.ai/guides/state-telemarketing-laws",
+     "checked": "2026-11-03"
+    }
+   },
+   "textRules": {
+    "text": "Since September 1, 2025, texts count as telephone solicitation in Texas. The state no-call list covers texts. Consumers can sue under the deceptive trade practices act.",
+    "citation": "Tex. Bus. & Com. Code chs. 302, 304 (SB 140, 2025)",
+    "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00140F.htm"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Get a Secretary of State registration certificate for each location that you call from",
+    "citation": "Tex. Bus. & Com. Code 302.101",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "UT": {
+   "name": "Utah",
+   "timeZones": [
+    "America/Denver"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": null,
+    "holidays": true,
+    "source": {
+     "label": "Utah Code § 13-25a-103(3)",
+     "url": "https://le.utah.gov/xcode/Title13/Chapter25A/13-25a-S103.html"
+    },
+    "note": "The hour and day limits do not apply when the person gives prior express consent."
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "State law bars unsolicited calls to numbers on the federal registry",
+    "citation": "Utah Code 13-25a-108"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Automatic dialers need prior express consent or a business relationship",
+    "citation": "Utah Code 13-25a-103(1), (2)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party, or a person with one party's prior consent, can intercept",
+    "citation": "Utah Code 77-23a-4(7)(b)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register each year with the Division of Consumer Protection and file a bond",
+    "citation": "Utah Code 13-26-102",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "VT": {
+   "name": "Vermont",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "The Secretary of State says that Vermont adopted the national registry",
+    "citation": "9 V.S.A. 2464a(b)(2); Vermont Secretary of State, Telemarketer"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "State ban mirrors federal limits on autodialed and prerecorded calls",
+    "citation": "9 V.S.A. 2464e"
+   },
+   "recordingConsent": {
+    "status": "unconfirmed",
+    "summary": "We did not confirm a Vermont statute on consent to record in official sources",
+    "citation": ""
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register with the Secretary of State before you solicit Vermont numbers",
+    "citation": "9 V.S.A. 2464a(b)(1), 2464b",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "VA": {
+   "name": "Virginia",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "State law bars solicitations to numbers on the national registry",
+    "citation": "Va. Code 59.1-514(B)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Prerecorded message devices need consent or a live operator first",
+    "citation": "Va. Code 59.1-518.2"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party, or a person with one party's prior consent, can intercept",
+    "citation": "Va. Code 19.2-62(B)(2)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "none",
+    "summary": "No telemarketer registration found in the Virginia Code titles that we searched",
+    "citation": "Va. Code tit. 59.1, 18.2, 56, 57, 38.2, 6.2, 54.1 searched",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "WA": {
+   "name": "Washington",
+   "timeZones": [
+    "America/Los_Angeles"
+   ],
+   "hours": {
+    "week": [
+     8,
+     20
+    ],
+    "sat": [
+     8,
+     20
+    ],
+    "sun": [
+     8,
+     20
+    ],
+    "holidays": false,
+    "source": {
+     "label": "RCW 80.36.390(8)",
+     "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=80.36.390"
+    }
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "State law bars solicitations to numbers on the federal registry",
+    "citation": "RCW 80.36.390(9)"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Do not use automatic dialers that play recorded messages for commercial solicitation",
+    "citation": "RCW 80.36.400"
+   },
+   "recordingConsent": {
+    "status": "all",
+    "summary": "All participants must consent. A recorded announcement is enough",
+    "citation": "RCW 9.73.030"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "licensedAgentExemption": {
+    "text": "The solicitation rules apply to agents. Agents are exempt only from RCW 19.158 registration.",
+    "source": {
+     "label": "Polca, state telemarketing laws for insurance agents",
+     "url": "https://polca.ai/guides/state-telemarketing-laws",
+     "checked": "2026-11-03"
+    }
+   },
+   "textRules": {
+    "text": "Commercial texts to Washington cell numbers need clear and affirmative advance consent, with or without an autodialer. Since June 11, 2026, statutory damages are $100 per text. Before that date, they were $500.",
+    "citation": "RCW 19.190.060; ESHB 2274 (2026)",
+    "url": "https://tcpa.com/state-telemarketing-laws/washington/"
+   },
+   "prerecordedBan": {
+    "text": "Washington bans automatic dialers that play prerecorded messages for commercial solicitation. This rule does not cover live-agent calls from a dialer.",
+    "citation": "RCW 80.36.400",
+    "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=80.36.400"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register with the Department of Licensing before you do business",
+    "citation": "RCW 19.158.050",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "WV": {
+   "name": "West Virginia",
+   "timeZones": [
+    "America/New_York"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "none",
+    "summary": "No state list found. The Attorney General points residents to the national registry",
+    "citation": "W. Va. Code ch. 46A, art. 6F; WV Attorney General, Preventing Robocalls"
+   },
+   "automatedCalls": {
+    "status": "none",
+    "summary": "No state consent rule for automated sales calls found",
+    "citation": "W. Va. Code searched for automated dialing and prerecorded message terms"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party, or a person with one party's prior consent, can intercept",
+    "citation": "W. Va. Code 62-1D-3(e)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register and post security with state tax officials 60 days before",
+    "citation": "W. Va. Code 46A-6F-301, 46A-6F-302",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "WI": {
+   "name": "Wisconsin",
+   "timeZones": [
+    "America/Chicago"
+   ],
+   "hours": {
+    "week": [
+     8,
+     21
+    ],
+    "sat": [
+     8,
+     21
+    ],
+    "sun": [
+     8,
+     21
+    ],
+    "holidays": false,
+    "federalOnly": true
+   },
+   "stateDncList": {
+    "status": "national",
+    "summary": "The state registry is the Wisconsin area code part of the national registry",
+    "citation": "Wis. Stat. 100.52(1)(fm), (4)(a)2."
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Prerecorded sales messages need consent. A rule requires a signed written agreement",
+    "citation": "Wis. Stat. 100.52(4)(a)1.; Wis. Admin. Code ATCP 127.83(2)(b)"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party, or a person with one party's prior consent, can intercept",
+    "citation": "Wis. Stat. 968.31(2)(c)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "Register each year with DATCP. The registration year ends November 30",
+    "citation": "Wis. Stat. 100.52(3), (4)(b)1.; Wis. Admin. Code ATCP 127.81",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  },
+  "WY": {
+   "name": "Wyoming",
+   "timeZones": [
+    "America/Denver"
+   ],
+   "hours": {
+    "week": [
+     8,
+     20
+    ],
+    "sat": [
+     8,
+     20
+    ],
+    "sun": [
+     8,
+     20
+    ],
+    "holidays": false,
+    "source": {
+     "label": "Wyo. Stat. § 40-12-302(d)",
+     "url": "https://law.justia.com/codes/wyoming/title-40/chapter-12/article-3/section-40-12-302/"
+    }
+   },
+   "stateDncList": {
+    "status": "state",
+    "summary": "The Attorney General calls the Telephone Preference Service the Wyoming do not call list. Verify this against the statute. Some sources say that Wyoming uses the national registry",
+    "citation": "Wyo. Stat. 40-12-301(a)(viii), 40-12-302(b); Wyoming Attorney General, Telephone Solicitation"
+   },
+   "automatedCalls": {
+    "status": "restricted",
+    "summary": "Automatic dialers and recorded message sales calls have limits",
+    "citation": "Wyo. Stat. 40-12-303"
+   },
+   "recordingConsent": {
+    "status": "one",
+    "summary": "A party, or a person with one party's prior consent, can intercept",
+    "citation": "Wyo. Stat. 7-3-702(b)(iv)"
+   },
+   "secondarySource": {
+    "label": "Telgrow 50-state table (official citations per cell)",
+    "url": "https://start.telgrow.cc/states/at-a-glance",
+    "checked": "2026-10-14"
+   },
+   "registration": {
+    "status": "required",
+    "summary": "File a notice with the Attorney General and name a process agent",
+    "citation": "Wyo. Stat. 40-12-305",
+    "source": "Telgrow 50-state table (secondary source: verify the statute and its exemptions)"
+   }
+  }
+ }
+}

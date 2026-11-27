@@ -1,0 +1,87 @@
+{
+ "$comment": "Insurance-specific rules Agent Desk applies on top of telemarketing law. Planning data, not legal advice.",
+ "checked": "2026-11-27",
+ "medicare": {
+  "unsolicitedContact": {
+   "text": "Medicare rules ban unsolicited calls, texts and door-to-door contact about Medicare Advantage or Part D plans. Contact only people who asked to hear from you. Keep that request on file.",
+   "citation": "42 CFR § 422.2264(a)(2)",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422/subpart-V/section-422.2264"
+  },
+  "tpmoDisclaimer": {
+   "text": "We do not offer every plan available in your area. Currently we represent [number] organizations which offer [number] products in your area. Please contact Medicare.gov or 1-800-MEDICARE to get information on all of your options.",
+   "citation": "42 CFR § 422.2267(e)(41)",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422/subpart-V/section-422.2267",
+   "note": "The disclaimer must include the number of organizations that you represent and the number of plans that you offer. Say it before you discuss benefits. A TPMO that sells for every MA organization in the area uses a different version."
+  },
+  "noFree": {
+   "text": "Do not describe a $0 premium or any benefit as free.",
+   "citation": "42 CFR § 422.2262",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422/subpart-V/section-422.2262"
+  },
+  "stateBans": {
+   "MS": {
+    "text": "Mississippi bans unsolicited telephone solicitations for Medicare Advantage plans. The exception is when the person called first about Medicare Advantage. The ban does not cover Medicare Supplement plans that agents sell. It does not apply where federal Medicare law preempts it.",
+    "coversRequestedContact": false,
+    "source": {
+     "label": "Miss. Code § 77-3-707(4) (HB 1350, 2024)",
+     "url": "https://billstatus.ls.state.ms.us/documents/2024/html/HB/1300-1399/HB1350SG.htm",
+     "checked": "2026-11-27"
+    }
+   }
+  },
+  "calendar": {
+   "marketingStart": "10-01",
+   "annualEnrollment": [
+    "10-15",
+    "12-07"
+   ],
+   "advantageOpenEnrollment": [
+    "01-01",
+    "03-31"
+   ],
+   "text": "Plan marketing for the next year can start October 1. Plans accept Annual Enrollment Period elections from October 15 to December 7. From January 1 to March 31, people already in a Medicare Advantage plan can make one change. They can switch plans or go back to Original Medicare. At other times, a person needs a Special Enrollment Period to enroll, or must be new to Medicare.",
+   "source": {
+    "label": "Medicare.gov: open enrollment",
+    "url": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+   }
+  },
+  "callRecording": {
+   "text": "Third-party marketing organizations must record Medicare marketing, sales and enrollment calls in full, and keep the recordings for 6 years.",
+   "citation": "42 CFR § 422.2274(g)(2)(ii)"
+  }
+ },
+ "leadVendors": {
+  "$comment": "Contract limits some vendors put on how long an agent may contact a lead. Matched case-insensitively against the vendor name.",
+  "everquote": {
+   "name": "EverQuote",
+   "contactDays": 90,
+   "text": "EverQuote's terms say that the agent must stop all calls and texts to a lead 90 days after the license date of the lead.",
+   "source": {
+    "label": "InsuranceAgencyTools, consent questions before buying leads",
+    "url": "https://insuranceagencytools.com/guides/insurance-lead-consent-questions/",
+    "checked": "2026-10-06"
+   },
+   "strength": "secondary source: treat it as a check, not a stop"
+  },
+  "next call club": {
+   "name": "Next Call Club",
+   "contactDays": 90,
+   "text": "Next Call Club's terms say that the agent must not contact a lead after 90 days.",
+   "source": {
+    "label": "InsuranceAgencyTools, consent questions before buying leads",
+    "url": "https://insuranceagencytools.com/guides/insurance-lead-consent-questions/",
+    "checked": "2026-10-06"
+   },
+   "strength": "secondary source: treat it as a check, not a stop"
+  }
+ },
+ "consentCertificates": {
+  "text": "TrustedForm deletes unclaimed certificates after about 72 hours (90 days at most). It keeps claimed certificates for 5 years. Claim the certificate when you buy the lead. If you do not, you can lose your proof of consent.",
+  "unclaimedDays": 3,
+  "source": {
+   "label": "Mav, how long you can text an insurance lead after consent (citing ActiveProspect)",
+   "url": "https://hiremav.com/blog/how-long-can-you-text-insurance-lead-after-consent",
+   "checked": "2026-11-22"
+  }
+ }
+}

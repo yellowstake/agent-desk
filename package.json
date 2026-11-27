@@ -1,0 +1,62 @@
+{
+  "name": "@yellowstake/agent-desk",
+  "mcpName": "io.github.yellowstake/agent-desk",
+  "version": "2.0.0",
+  "description": "Can I call, autodial or text this lead? Open compliance rules and checks for US insurance agents who buy leads: consent, Do Not Call, state calling hours, call caps, recording consent, Medicare limits. Library, MCP server, cited rules dataset and self-hosted NANPA phone lookups.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./phone": "./src/phone.js",
+    "./rules/*": "./rules/*"
+  },
+  "bin": {
+    "agent-desk": "bin/agent-desk-mcp.js",
+    "agent-desk-mcp": "bin/agent-desk-mcp.js",
+    "agent-desk-numbering": "bin/agent-desk-numbering.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "rules",
+    "README.md",
+    "LICENSE",
+    "rules/LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.10"
+  },
+  "keywords": [
+    "tcpa",
+    "telemarketing",
+    "do-not-call",
+    "insurance",
+    "insurance-agents",
+    "leads",
+    "compliance",
+    "mcp",
+    "model-context-protocol",
+    "calling-hours",
+    "tcpa-compliance",
+    "dnc",
+    "state-calling-hours",
+    "telemarketing-laws",
+    "lead-compliance",
+    "insurance-leads"
+  ],
+  "homepage": "https://yellowstake.com/tools/agent-desk",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yellowstake/agent-desk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yellowstake/agent-desk/issues"
+  }
+}

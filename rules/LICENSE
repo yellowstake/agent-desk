@@ -1,0 +1,9 @@
+The rules data in this folder (states.json, federal.json, insurance.json) is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Attribute as: Agent Desk by Yellow Stake, https://yellowstake.com/tools/agent-desk
+
+Statutes and regulations quoted or cited are public law. Each rule names its source and the date
+it was checked. Some rows were compiled from secondary tables that cite official sources; those rows
+name the secondary source in `secondarySource` or `source`. The data is a planning aid, not legal advice.

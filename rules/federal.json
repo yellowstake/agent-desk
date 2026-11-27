@@ -1,0 +1,68 @@
+{
+ "$comment": "Federal US rules Agent Desk applies to every lead. Planning data, not legal advice.",
+ "checked": "2026-11-27",
+ "rules": {
+  "callingWindow": {
+   "text": "Make no telephone solicitation before 8 a.m. or after 9 p.m. in the called person's local time. We apply this rule to marketing texts too.",
+   "hours": [
+    8,
+    21
+   ],
+   "citation": "47 CFR § 64.1200(c)(1), (e); 16 CFR § 310.4(c)",
+   "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200"
+  },
+  "writtenConsentForAutomation": {
+   "text": "Marketing calls or texts to a cell phone need prior express written consent if they use an autodialer or an artificial or prerecorded voice. This consent is a signed agreement (e-signatures count). It must clearly authorize the seller to contact that number this way. It must also say that consent is not a condition of purchase.",
+   "citation": "47 CFR § 64.1200(a)(2), (f)(9)",
+   "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200"
+  },
+  "oneToOneVacated": {
+   "text": "A court vacated the FCC's one-to-one consent rule (Insurance Marketing Coalition v. FCC, 11th Cir., Jan 24, 2025). One form can name several sellers. But the consent must still name the seller who calls.",
+   "citation": "Insurance Marketing Coalition v. FCC, No. 24-10277 (11th Cir. Jan. 24, 2025); 90 FR 42137 (Aug. 29, 2025)",
+   "url": "https://media.ca11.uscourts.gov/opinions/pub/files/202410277.pdf"
+  },
+  "nationalDnc": {
+   "text": "Do not make telephone solicitations to numbers on the National Do Not Call Registry. There are two exceptions: the person signed a written agreement for you to contact them, or you have an established business relationship. The rule covers texts too.",
+   "citation": "47 CFR § 64.1200(c)(2), (e)",
+   "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200"
+  },
+  "dncScrubAge": {
+   "text": "The safe harbor requires a copy of the registry that you got no more than 31 days before the call.",
+   "days": 31,
+   "citation": "47 CFR § 64.1200(c)(2)(i)",
+   "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200"
+  },
+  "establishedBusinessRelationship": {
+   "text": "An inquiry or application creates an established business relationship for 3 months. A purchase creates one for 18 months. The relationship covers only the company that the person dealt with, not a later buyer of the lead. A do-not-call request ends the relationship.",
+   "inquiryDays": 90,
+   "purchaseDays": 540,
+   "citation": "47 CFR § 64.1200(f)(5)",
+   "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200"
+  },
+  "optOut": {
+   "text": "Honor opt-outs within 10 business days and keep them for 5 years. From November 25, 2026, an opt-out from any telemarketing call or text revokes consent for all telemarketing calls and texts from that caller. Texts must accept the standard keywords: stop, quit, end, revoke, opt out, cancel, unsubscribe. Callers can now designate one exclusive opt-out method: automated key-press, the standard text keywords, or a website or phone number. They can do this only if every message that needs consent discloses the method.",
+   "citation": "47 CFR § 64.1200(a)(10), (d)(3), (d)(6); FCC 26-67",
+   "url": "https://www.federalregister.gov/documents/full_text/html/2026/10/26/2026-21821.html"
+  },
+  "identification": {
+   "text": "Give your name, the agency you call for, and a phone number or address.",
+   "citation": "47 CFR § 64.1200(d)(4); 16 CFR § 310.4(d)",
+   "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200"
+  },
+  "damages": {
+   "text": "Damages are $500 per call or text. They can be up to $1,500 if the caller acted willfully or knowingly.",
+   "citation": "47 U.S.C. § 227(b)(3), (c)(5)",
+   "url": "https://www.law.cornell.edu/uscode/text/47/227"
+  },
+  "reassignedNumbers": {
+   "text": "Before you call or text an aged lead on old consent, check the FCC Reassigned Numbers Database. A number that went to a new user has no consent. A \"no\" answer is a safe harbor if the database is wrong.",
+   "citation": "47 CFR § 64.1200(m)",
+   "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200"
+  },
+  "aiVoice": {
+   "text": "AI-generated voices count as artificial voices under the TCPA. Thus, sales calls with an AI voice need the same prior express written consent as prerecorded calls.",
+   "citation": "FCC 24-17",
+   "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200"
+  }
+ }
+}
