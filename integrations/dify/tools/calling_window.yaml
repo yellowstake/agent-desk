@@ -1,0 +1,31 @@
+identity:
+  name: calling_window
+  author: bjorn0811
+  label:
+    en_US: Calling window check
+description:
+  human:
+    en_US: Evaluate whether a time falls inside the configured state and federal calling hours.
+  llm: Evaluate only the calling-hours dimension for a U.S. state at a given instant. The result is not a determination that a lead may be called.
+parameters:
+  - name: state
+    type: string
+    required: true
+    label:
+      en_US: State code
+    human_description:
+      en_US: Two-letter U.S. state or District of Columbia code, such as FL.
+    llm_description: Two-letter U.S. state code such as FL, or DC.
+    form: llm
+  - name: at
+    type: string
+    required: false
+    label:
+      en_US: Time to check
+    human_description:
+      en_US: ISO 8601 date and time with a UTC offset. Leave blank for the current time.
+    llm_description: ISO 8601 timestamp with an explicit UTC offset or Z. Omit to use the current time.
+    form: llm
+extra:
+  python:
+    source: tools/calling_window.py

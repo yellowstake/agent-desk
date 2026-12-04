@@ -1,0 +1,14 @@
+identity:
+  author: bjorn0811
+  name: agent_desk_outreach_rules
+  label:
+    en_US: Agent Desk Outreach Rules
+  description:
+    en_US: Look up public state outreach rules or evaluate a proposed insurance calling time.
+  icon: icon.png
+tools:
+  - tools/state_outreach_rules.yaml
+  - tools/calling_window.yaml
+extra:
+  python:
+    source: provider/agent_desk_outreach_rules.py
