@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agent-desk",
+  "displayName": "Agent Desk",
+  "version": "1.0.0",
+  "description": "Look up cited state calling windows and evaluate configured outreach rules for U.S. insurance workflows through the public Agent Desk MCP server.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find the configured Pennsylvania insurance outreach hours and show the source links.",
+    "Check the Texas calling window for 2026-12-10T07:15:00Z and report the next opening in local time.",
+    "Compare the configured Saturday and Sunday calling windows for two states and cite each source."
+  ],
+  "author": {
+    "name": "Yellow Stake",
+    "url": "https://yellowstake.com"
+  },
+  "homepage": "https://yellowstake.com/tools/agent-desk",
+  "repository": "https://github.com/yellowstake/agent-desk",
+  "license": "MIT",
+  "keywords": ["insurance", "calling-hours", "outreach-planning", "mcp"]
+}
