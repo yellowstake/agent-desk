@@ -1,0 +1,22 @@
+identity:
+  name: state_outreach_rules
+  author: bjorn0811
+  label:
+    en_US: State outreach rules
+description:
+  human:
+    en_US: Read the configured insurance outreach rules and citations for a U.S. state.
+  llm: Retrieve the configured state rules, including calling hours, call caps and sources. Use this for research. It does not determine consent or whether a specific lead may be contacted.
+parameters:
+  - name: state
+    type: string
+    required: true
+    label:
+      en_US: State code
+    human_description:
+      en_US: Two-letter U.S. state or District of Columbia code, such as PA.
+    llm_description: Two-letter U.S. state code such as PA, or DC.
+    form: llm
+extra:
+  python:
+    source: tools/state_outreach_rules.py
