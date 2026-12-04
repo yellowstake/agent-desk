@@ -130,7 +130,9 @@ test('real NANPA files', { skip: !dir || !existsSync(`${dir}/co.zip`) }, async (
   assert.ok(records.size > 300);
 });
 
-test('self-hosted lookups read the files the numbering command writes', async () => {
+test('self-hosted lookups read the files the numbering command writes', async (t) => {
+  // Keep the lookup clock within the freshness window of the NANPA fixture.
+  t.mock.method(Date, 'now', () => Date.parse('2026-11-29T00:00:00Z'));
   const dir = mkdtempSync(join(tmpdir(), 'agent-desk-numbering-'));
   try {
     assert.equal(hasNumberingData(dir), false);

@@ -1,0 +1,13 @@
+{
+  "name": "agent-desk",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to Agent Desk for cited contact-planning rules and lead checks for U.S. insurance agencies.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "agent-desk": {
+      "type": "http",
+      "url": "https://yellowstake.com/mcp",
+      "trust": false
+    }
+  }
+}
