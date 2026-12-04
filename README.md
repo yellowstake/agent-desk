@@ -38,6 +38,16 @@ There are no dependencies and no network calls (except the optional data downloa
 
 **In Claude, ChatGPT, Cursor or any MCP client (hosted):** add `https://yellowstake.com/mcp` as a custom connector. No account. Each tool answers in plain text (verdict per channel, reasons with citations, wait times in the lead's local time), with the full JSON alongside as structured content.
 
+**In Gemini CLI:**
+
+Install the extension to connect Gemini CLI to the hosted Agent Desk MCP server. The server requires no account or API key.
+
+```sh
+gemini extensions install https://github.com/yellowstake/agent-desk
+```
+
+After installation, run `/mcp` in Gemini CLI to see the tools. For a first check, ask it to look up Pennsylvania’s calling rules and show the cited sources. You can try the same tools [in the browser](https://yellowstake.com/tools/agent-desk).
+
 **As a local MCP server:**
 
 ```sh
